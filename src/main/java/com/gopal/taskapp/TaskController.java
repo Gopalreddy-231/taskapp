@@ -12,6 +12,7 @@ import java.util.List;
 public class TaskController {
     @Autowired
     public TaskRepository taskRepository;
+    // This is a Controller class
     @GetMapping
     public List<Task> getAllTasks(@RequestParam(required = false) Boolean completed){
         if(completed==null){
